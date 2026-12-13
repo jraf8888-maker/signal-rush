@@ -1,0 +1,12 @@
+{
+  "name": "signal-rush",
+  "version": "1.0.0",
+  "description": "A 60-second rhythm-reflex duel built for an esports event booth.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/",
+    "start": "node serve.js"
+  },
+  "license": "MIT"
+}

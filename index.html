@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Signal Rush: a 60-second booth duel</title>
+  <meta name="description" content="A 60-second rhythm-reflex duel built for an esports event booth: read the signal, dodge the decoys, out-draft your rival.">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Signal Rush playfield"></canvas>
+
+  <div id="ui">
+    <section id="title" class="screen active">
+      <h1>SIGNAL<span>RUSH</span></h1>
+      <p class="tag">60 seconds. Four lanes. Read the signal, dodge the decoys, out-draft your rival.</p>
+      <div class="buttons">
+        <button data-act="solo"><kbd>1</kbd>Solo run</button>
+        <button data-act="duel"><kbd>2</kbd>1v1 duel</button>
+        <button data-act="board" class="ghost"><kbd>B</kbd>Leaderboard</button>
+      </div>
+      <div class="howto">
+        <div><b>Solo</b> <kbd>D</kbd><kbd>F</kbd><kbd>J</kbd><kbd>K</kbd></div>
+        <div><b class="p1">Player 1</b> <kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><kbd>F</kbd></div>
+        <div><b class="p2">Player 2</b> <kbd>J</kbd><kbd>K</kbd><kbd>L</kbd><kbd>;</kbd></div>
+        <div>Touch screen: tap the lanes</div>
+      </div>
+      <ul class="rules">
+        <li><i class="sig"></i>Hit a signal as it crosses the line</li>
+        <li><i class="dec"></i>Let decoys pass: hitting one costs 200</li>
+        <li><i class="crd"></i>Twice a round, draft a power card</li>
+      </ul>
+    </section>
+
+    <section id="draft" class="screen">
+      <div class="draft-title">DRAFT PICK</div>
+      <div class="draft-panels"></div>
+      <div class="draft-timer"><span></span></div>
+    </section>
+
+    <section id="results" class="screen"></section>
+
+    <section id="board" class="screen">
+      <h2>Top 10</h2>
+      <ol class="board-list"></ol>
+      <p class="hint">Press <kbd>Enter</kbd> or tap to return</p>
+    </section>
+  </div>
+
+  <button id="mute" type="button" aria-label="Toggle sound">Sound on (M)</button>
+
+  <script type="module" src="src/game.js"></script>
+</body>
+</html>
